@@ -139,11 +139,15 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 ## Screenshots
 
-> Add screenshots of your running local instance here before submitting your portfolio link (e.g., `docs/screenshots/dashboard-desktop.png` and `docs/screenshots/dashboard-mobile.png`).
 
-- **Desktop Dashboard**: Users directory with search/sort controls on the left and the selected user's posts and expandable comments on the right.
-- **Mobile View**: Responsive stacked layout with full filtering and post inspection support.
-- **Error Handling**: Structured error banner showing error type, HTTP status, endpoint URL, and a retry button.
+- **Desktop Dashboard**:
+  <img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/69e85ee7-ad71-40a6-bd2a-253112e4e784" />
+
+City filtering
+<img width="1912" height="983" alt="image" src="https://github.com/user-attachments/assets/840d59f0-530f-46b1-8a1b-eeebddd40849" />
+
+Filtered results
+<img width="1906" height="957" alt="image" src="https://github.com/user-attachments/assets/7f94644a-c0f6-4159-ab1c-3ebd5f043217" />
 
 ## License
 
